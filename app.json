@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Fikir Finans",
+    "slug": "fikir-finans",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fikir-finans",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fikir.finans"
+    },
+    "android": {
+      "package": "com.fikir.finans",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
