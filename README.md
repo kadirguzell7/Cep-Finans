@@ -1,4 +1,4 @@
-# Fikir Finans — React Native (Expo) Kişisel Finans Uygulaması
+# Kişisel Finans Uygulaması
 
 Eldeki nakit, aktif/pasif gelirler, giderler ve borçlara göre **yeme-içme bütçesi**, **birikim hedefi** ve **kişiselleştirilmiş finansal öneriler** üreten React Native + Expo Router uygulaması.
 
