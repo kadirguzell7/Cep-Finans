@@ -5,7 +5,7 @@ Eldeki nakit, aktif/pasif gelirler, giderler ve borçlara göre **yeme-içme bü
 ## Mimari ve Klasör Yapısı
 
 ```text
-fikir/
+Finansım/
 ├── app/                         # Expo Router dosya tabanlı navigasyon
 │   ├── _layout.tsx              # Root Stack + FinanceProvider + Onboarding yönlendirmesi
 │   ├── onboarding.tsx           # İlk giriş kurulum sihirbazı (iş, nakit, gelir, gider, borç)
